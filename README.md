@@ -1,0 +1,1 @@
+A simple site to test your typing speed
